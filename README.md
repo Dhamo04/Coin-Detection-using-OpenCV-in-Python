@@ -36,8 +36,7 @@ import matplotlib.pyplot as plt
 import os
 image_path = "coin.jpg" 
 # Load image
-image = cv2.imread("C:\\Users\\admin\\Downloads\\CoinsA.png")
-
+image = cv2.imread("COIN.png")
 imageRGB = cv2.cvtColor(image, cv2.COLOR_BGR2RGB)
 
 
